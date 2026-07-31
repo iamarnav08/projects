@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Projects & Publications</title>
+
+```
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    body {
+        font-family: Arial, Helvetica, sans-serif;
+        min-height: 100vh;
+        background: linear-gradient(135deg, #160b2e, #2b1250, #4b1d75);
+        color: #ffffff;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 60px 20px;
+    }
+
+    .container {
+        width: 100%;
+        max-width: 950px;
+        text-align: center;
+    }
+
+    h1 {
+        font-size: 3rem;
+        margin-bottom: 10px;
+        background: linear-gradient(90deg, #d8b4fe, #a855f7);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+    }
+
+    .subtitle {
+        color: #d8c8e8;
+        font-size: 1.1rem;
+        margin-bottom: 45px;
+    }
+
+    .section-title {
+        font-size: 1.8rem;
+        margin: 55px 0 25px;
+        color: #e9d5ff;
+    }
+
+    .projects {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 25px;
+    }
+
+    .project-card {
+        text-decoration: none;
+        color: white;
+        background: rgba(255, 255, 255, 0.08);
+        border: 1px solid rgba(216, 180, 254, 0.25);
+        border-radius: 18px;
+        padding: 40px 25px;
+        min-height: 180px;
+
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+
+        backdrop-filter: blur(10px);
+
+        transition: transform 0.25s ease,
+                    background 0.25s ease,
+                    border-color 0.25s ease,
+                    box-shadow 0.25s ease;
+    }
+
+    .project-card:hover {
+        transform: translateY(-8px);
+        background: rgba(168, 85, 247, 0.18);
+        border-color: #c084fc;
+        box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3);
+    }
+
+    .project-number {
+        font-size: 0.85rem;
+        color: #c084fc;
+        margin-bottom: 12px;
+        letter-spacing: 2px;
+        text-transform: uppercase;
+    }
+
+    .project-title {
+        font-size: 1.5rem;
+        font-weight: bold;
+        margin-bottom: 12px;
+        line-height: 1.4;
+    }
+
+    .view-project {
+        font-size: 0.9rem;
+        color: #d8b4fe;
+    }
+
+    footer {
+        margin-top: 45px;
+        color: #a995b9;
+        font-size: 0.85rem;
+    }
+
+    @media (max-width: 650px) {
+        h1 {
+            font-size: 2.3rem;
+        }
+
+        .projects {
+            grid-template-columns: 1fr;
+        }
+
+        .project-card {
+            min-height: 150px;
+        }
+
+        .section-title {
+            font-size: 1.5rem;
+        }
+    }
+</style>
+```
+
+</head>
+
+<body>
+
+```
+<main class="container">
+
+    <h1>My Projects</h1>
+
+    <p class="subtitle">
+        Explore my projects and work on GitHub
+    </p>
+
+
+    <!-- Projects Section -->
+
+    <div class="projects">
+
+        <!-- Project 1 -->
+        <a class="project-card"
+           href="https://github.com/Hardik1106/BRSM_Project"
+           target="_blank"
+           rel="noopener noreferrer">
+
+            <div class="project-number">Project 01</div>
+
+            <div class="project-title">
+                VR Kinematic Time-Series Analysis
+            </div>
+
+            <div class="view-project">
+                View on GitHub →
+            </div>
+
+        </a>
+
+
+        <!-- Project 2 -->
+        <a class="project-card"
+           href="https://github.com/Hardik1106/INLP_Project"
+           target="_blank"
+           rel="noopener noreferrer">
+
+            <div class="project-number">Project 02</div>
+
+            <div class="project-title">
+                Investigating the Mechanistic Faithfulness of Chain-of-Thought
+                (LLM Interpretability, SAEs, Feature Ablation)
+            </div>
+
+            <div class="view-project">
+                View on GitHub →
+            </div>
+
+        </a>
+
+
+        <!-- Project 3 -->
+        <a class="project-card"
+           href="https://github.com/Hardik1106/EVST_Project"
+           target="_blank"
+           rel="noopener noreferrer">
+
+            <div class="project-number">Project 03</div>
+
+            <div class="project-title">
+                Climate Vulnerability Index for Delhi NCR
+            </div>
+
+            <div class="view-project">
+                View on GitHub →
+            </div>
+
+        </a>
+
+
+        <!-- Project 4 -->
+        <a class="project-card"
+           href="https://github.com/iamarnav08/MidiMorphin"
+           target="_blank"
+           rel="noopener noreferrer">
+
+            <div class="project-number">Project 04</div>
+
+            <div class="project-title">
+                MidiMorphin
+            </div>
+
+            <div class="view-project">
+                View on GitHub →
+            </div>
+
+        </a>
+
+    </div>
+
+
+    <!-- Publications Section -->
+
+    <h2 class="section-title">Publications</h2>
+
+    <div class="projects">
+
+        <!-- Publication 1 -->
+        <a class="project-card"
+           href="https://ihdia.iiit.ac.in/episam/"
+           target="_blank"
+           rel="noopener noreferrer">
+
+            <div class="project-number">Publication 01</div>
+
+            <div class="project-title">
+                EpiSAM: Character Segmentation in Challenging Stone Inscriptions
+            </div>
+
+            <div class="view-project">
+                View Publication →
+            </div>
+
+        </a>
+
+
+        <!-- Publication 2 -->
+        <a class="project-card"
+           href="https://ihdia.iiit.ac.in/shilalekhya-binarization/"
+           target="_blank"
+           rel="noopener noreferrer">
+
+            <div class="project-number">Publication 02</div>
+
+            <div class="project-title">
+                Unveiling Text in Challenging Stone Inscriptions: A Character-Context-Aware Patching Strategy for Binarization
+            </div>
+
+            <div class="view-project">
+                View Publication →
+            </div>
+
+        </a>
+
+    </div>
+
+
+    <footer>
+        © 2026 • My Projects & Publications
+    </footer>
+
+</main>
+```
+
+</body>
+</html>
